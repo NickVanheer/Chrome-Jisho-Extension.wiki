@@ -2,6 +2,9 @@ This extension allows you to look up a word on the popular Japanese dictionary w
 You can click the extension icon and enter a word to look up, 
 or you can select a word to look up on the webpage you're viewing first.
 
+Video: https://youtu.be/uP6OZ1lCSNE
+![](https://immersivenick.files.wordpress.com/2016/01/screenshot_71.jpg?w=705)
+
 A popular extension similar like this, Rikaikun, already exists, but it only allows you to translate Japanese words.
 With this plugin you can easily get all information related to both English and Japanese words on Jisho.org. 
 Furthermore it's also a great tool when you're watching Japanese movies/trailers etc. in your browser 
